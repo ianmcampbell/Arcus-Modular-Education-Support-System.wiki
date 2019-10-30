@@ -1,2 +1,3 @@
 Welcome to the Arcus-Modular-Education-Support-System wiki!
 
+[Creating New Lessons](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Creating-New-Lessons)
