@@ -8,5 +8,7 @@
 
 [Renaming Curricula](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Renaming-Curricula)
 
+[Updating Lessons](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Updating-Lessons)
+
 ## Under the Hood
-[Understanding File Structure] https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Understanding-File-Structure
+[Understanding File Structure](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Understanding-File-Structure)
