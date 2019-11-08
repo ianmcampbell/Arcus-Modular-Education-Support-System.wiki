@@ -1,0 +1,1 @@
+systemctl restart shiny-server.service
