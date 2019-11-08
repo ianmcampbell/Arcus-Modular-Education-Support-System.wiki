@@ -13,5 +13,5 @@ Still having issues? Check the Logs.
 
 Missing a package? Shiny apps cannot install packages on the fly.
 1. Log into the server as the shiny user. Note that the administrator will have to add your SSH public key to the known hosts: `ssh shiny@www.a-mess.org -p 4000`
-2. Install the package from the command line: `R -e "install.packages('lsr')"`
+2. Install the package from the command line: `R -e "install.packages('lsr')"` Note that you should replace `lsr` with your package name. 
 3. Notify the administrators so that the package can be added to the server startup script. 
