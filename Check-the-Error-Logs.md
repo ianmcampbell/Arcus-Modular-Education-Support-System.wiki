@@ -1,0 +1,5 @@
+Still having issues? Check the Logs.
+
+1. Log into the server as the shiny user. Note that the administrator will have to add your SSH public key to the known hosts: ssh shiny@www.a-mess.org -p 4000    
+2. Move to the log directory with cd /var/log/shiny-server/.
+3. Identify the log file of the lesson that is having problems and read it with more. For example more sb-two-sample-t-test-shiny-20191108-153547-34411.log
