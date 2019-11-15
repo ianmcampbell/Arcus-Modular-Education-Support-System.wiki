@@ -2,6 +2,7 @@ To update all Lessons on the A-MESS server:
 1. Commit the changes to the master branch of the https://github.com/braunsb/Lessons repo.
 2. Log into the server as the shiny user. Note that the administrator will have to add your SSH public key to the known hosts: `ssh shiny@www.a-mess.org -p 4000`
 3. Execute the following code to download all of the files from the Lessons repo to the server: `curl https://codeload.github.com/braunsb/Lessons/tar.gz/master | tar -C /srv/shiny-server/ -xz --strip=1 Lessons-master/`
+4. If you have changed the name of any files, you will need to manually remove any old files from the server. 
 
 Note: this also updates the `ModuleTable.csv` file.
 
