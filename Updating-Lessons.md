@@ -1,6 +1,13 @@
+
 To update all Lessons on the A-MESS server:
+
+1. Execute the following code to download all of the files from the Lessons repo to the server: `curl https://codeload.github.com/braunsb/Lessons/tar.gz/master | tar -C /srv/shiny-server/ -xz --strip=1 Lessons-master/`		
+3. Execute the following code to update the server's copy of the repo: `git -C /srv/shiny-server/Lessons/ pull`.   
+4. If you have changed the name of any files, you will need to manually remove any old files from the server. Log into the server as the shiny user. Navigate to the directory where the lesson is located and use the `rm` command to delete any extraneous files. 
+
+[DO NOT USE THIS METHOD YET—USE THE PREVIOUS ONE
 1. Commit the changes to the master branch of the https://github.com/braunsb/Lessons repo.
-2. Visit [http://www.a-mess.org/TableUpdater/](http://www.a-mess.org/TableUpdater/) and press the "Pull Lesson Updates from GitHub" button. 
+2. Visit [http://www.a-mess.org/TableUpdater/](http://www.a-mess.org/TableUpdater/) and press the "Pull Lesson Updates from GitHub" button.] 
 
 Still having issues? Check the Logs.
 
