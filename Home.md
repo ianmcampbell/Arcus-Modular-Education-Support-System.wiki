@@ -14,3 +14,5 @@
 [Understanding File Structure](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Understanding-File-Structure)
 
 [Understanding TableUpdater](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Understanding-UpdateTable)
+
+[Understanding PackageManagement](https://github.com/ianmcampbell/Arcus-Modular-Education-Support-System/wiki/Understanding-PackageManagement)
