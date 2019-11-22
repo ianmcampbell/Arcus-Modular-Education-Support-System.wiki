@@ -1,4 +1,4 @@
-# Functions of UpdateTable app.R
+# Functions of TableUpdater app.R
 This app has two main functions.
 
 1. Update the ModuleTable.csv file
