@@ -1,3 +1,5 @@
+### Where to find it: www.a-mess.org/TableUpdater/
+
 # Functions of TableUpdater app.R
 This app has two main functions.
 
